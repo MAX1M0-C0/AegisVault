@@ -42,45 +42,24 @@ jobs:
           }
           echo "OK: Zero INTERNET permission and Android 12+ dataExtractionRules verified."
 
-      - name: Decode Release Keystore (if configured)
-        id: keystore
-        env:
-          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+      - name: Build Debug APK
+        run: gradle assembleDebug --no-daemon
+
+      - name: Prepare Debug Artifact & SHA-256 Checksum
         run: |
-          if [ -n "$KEYSTORE_BASE64" ]; then
-            echo "$KEYSTORE_BASE64" | base64 --decode > "${{ runner.temp }}/release.jks"
-            echo "signed=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "signed=false" >> "$GITHUB_OUTPUT"
-            echo "WARNING: KEYSTORE_BASE64 secret not set; building unsigned release APK."
+          cd app/build/outputs/apk/debug
+          if [ -f app-debug.apk ]; then
+            sha256sum app-debug.apk > app-debug.apk.sha256
+            cat app-debug.apk.sha256
           fi
 
-      - name: Build Release APK (R8/ProGuard)
-        env:
-          KEYSTORE_FILE: ${{ steps.keystore.outputs.signed == 'true' && format('{0}/release.jks', runner.temp) || '' }}
-          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
-          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
-          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
-        run: ./gradlew assembleDebug --no-daemon
-
-      - name: Prepare Release Artifact & SHA-256 Checksum
-        run: |
-          cd app/build/outputs/apk/release
-          if [ -f app-release.apk ]; then
-            sha256sum app-release.apk > app-release.apk.sha256
-            cat app-release.apk.sha256
-          elif [ -f app-release-unsigned.apk ]; then
-            sha256sum app-release-unsigned.apk > app-release-unsigned.apk.sha256
-            cat app-release-unsigned.apk.sha256
-          fi
-
-      - name: Upload Release APK & Checksum
+      - name: Upload Debug APK & Checksum
         uses: actions/upload-artifact@v4
         with:
-          name: AegisVault-release-apk
+          name: AegisVault-debug-apk
           path: |
-            app/build/outputs/apk/release/*.apk
-            app/build/outputs/apk/release/*.sha256
+            app/build/outputs/apk/debug/*.apk
+            app/build/outputs/apk/debug/*.sha256
 
       - name: Create GitHub Release (on v* tag)
         if: startsWith(github.ref, 'refs/tags/v')
@@ -88,5 +67,5 @@ jobs:
         with:
           generate_release_notes: true
           files: |
-            app/build/outputs/apk/release/*.apk
-            app/build/outputs/apk/release/*.sha256
+            app/build/outputs/apk/debug/*.apk
+            app/build/outputs/apk/debug/*.sha256
