@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AegisVault</string>
+    <string name="zero_network_badge">ZERO-NETWORK • OFFLINE</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_totp">2FA</string>
+    <string name="nav_docs">Docs</string>
+    <string name="nav_firewall">Firewall</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Lock Screen -->
+    <string name="lock_setup_title">Create Master PIN</string>
+    <string name="lock_setup_subtitle">Protects your vault, 2FA secrets, and documents offline.</string>
+    <string name="lock_confirm_title">Confirm Master PIN</string>
+    <string name="lock_enter_title">Unlock AegisVault</string>
+    <string name="lock_enter_subtitle">Enter your 4–8 digit PIN or use biometrics</string>
+    <string name="lock_pin_mismatch">PINs do not match. Try again.</string>
+    <string name="lock_pin_wrong">Incorrect PIN</string>
+    <string name="lock_pin_short">Enter at least 4 digits</string>
+    <string name="lock_use_biometric">Use Biometrics</string>
+    <string name="lock_continue">Continue</string>
+    <string name="lock_unlock">Unlock</string>
+    <string name="biometric_prompt_title">Unlock AegisVault</string>
+    <string name="biometric_prompt_subtitle">Verify your identity to access encrypted data</string>
+    <string name="biometric_cancel">Use PIN</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Privacy Overview</string>
+    <string name="dashboard_subtitle">All data stays encrypted on this device. No internet permission.</string>
+    <string name="stat_vault_files">Vault Files</string>
+    <string name="stat_totp_codes">2FA &amp; Notes</string>
+    <string name="stat_documents">Documents</string>
+    <string name="stat_firewall">Firewall</string>
+    <string name="status_active">Active</string>
+    <string name="status_inactive">Off</string>
+    <string name="status_blocked_apps">%1$d blocked</string>
+    <string name="alert_expiring_soon">%1$d document(s) expiring within 30 days</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="action_clean_image">Clean Metadata</string>
+    <string name="action_add_totp">Add 2FA Code</string>
+    <string name="action_add_doc">Add Document</string>
+    <string name="action_toggle_firewall">Local Firewall</string>
+    <string name="share_cleaned_result">Metadata cleaned! %1$d sensitive tag(s) removed.</string>
+
+    <!-- Vault & Metadata Cleaner -->
+    <string name="vault_title">Vault &amp; Metadata</string>
+    <string name="vault_import">Import to Vault</string>
+    <string name="vault_clean_share">Clean &amp; Share Photo</string>
+    <string name="vault_strip_toggle">Strip EXIF/GPS metadata on import</string>
+    <string name="vault_empty">Your encrypted vault is empty.\nImport files or clean image metadata before sharing.</string>
+    <string name="vault_stripped_badge">Cleaned (%1$d tags)</string>
+    <string name="vault_encrypted_badge">AES-256</string>
+    <string name="vault_share">Share</string>
+    <string name="vault_delete">Delete</string>
+
+    <!-- 2FA & Secret Notes -->
+    <string name="totp_title">2FA &amp; Secret Notes</string>
+    <string name="totp_tab_codes">2FA Codes</string>
+    <string name="totp_tab_notes">Notes &amp; Recovery</string>
+    <string name="totp_add">Add 2FA</string>
+    <string name="totp_add_note">Add Note</string>
+    <string name="totp_empty">No 2FA accounts yet.\nAdd a Base32 secret or paste an otpauth:// URI.</string>
+    <string name="notes_empty">No encrypted notes or recovery codes yet.</string>
+    <string name="totp_issuer">Service (e.g. GitHub)</string>
+    <string name="totp_account">Account / Email</string>
+    <string name="totp_secret">Base32 Secret or otpauth:// URI</string>
+    <string name="totp_copied">Code copied to clipboard</string>
+    <string name="totp_invalid_secret">Invalid Base32 secret or otpauth URI</string>
+    <string name="note_title">Title</string>
+    <string name="note_content">Secret content / recovery codes</string>
+    <string name="note_recovery_toggle">Mark as recovery codes</string>
+    <string name="note_recovery_badge">RECOVERY</string>
+
+    <!-- Documents -->
+    <string name="docs_title">Identity Documents</string>
+    <string name="docs_add">Add Document</string>
+    <string name="docs_empty">No documents saved yet.\nStore IDs, passports, cards, or insurance offline.</string>
+    <string name="doc_cat_id">ID Card</string>
+    <string name="doc_cat_passport">Passport</string>
+    <string name="doc_cat_card">Card</string>
+    <string name="doc_cat_insurance">Insurance</string>
+    <string name="doc_cat_other">Other</string>
+    <string name="doc_field_title">Document Title</string>
+    <string name="doc_field_number">Document Number</string>
+    <string name="doc_field_holder">Holder Name</string>
+    <string name="doc_field_expiry">Expiry Date (YYYY-MM-DD)</string>
+    <string name="doc_field_notes">Notes (optional)</string>
+    <string name="doc_attach_image">Attach Photo</string>
+    <string name="doc_image_attached">Photo attached</string>
+    <string name="doc_share_watermarked">Share Watermarked</string>
+    <string name="doc_watermark_text">FOR VERIFICATION ONLY</string>
+    <string name="doc_expired">Expired %1$d days ago</string>
+    <string name="doc_expires_in">Expires in %1$d days</string>
+
+    <!-- Local Firewall -->
+    <string name="firewall_title">Local VPN Firewall</string>
+    <string name="firewall_desc">Blocks internet access per app locally via VpnService. Zero external servers, zero INTERNET permission.</string>
+    <string name="firewall_toggle_on">Firewall Active</string>
+    <string name="firewall_toggle_off">Firewall Stopped</string>
+    <string name="firewall_search">Search apps…</string>
+    <string name="firewall_show_system">Show system apps</string>
+    <string name="firewall_blocked">Blocked</string>
+    <string name="firewall_allowed">Allowed</string>
+    <string name="firewall_stop">Stop</string>
+    <string name="firewall_channel_name">Local Firewall</string>
+    <string name="firewall_notification_title">AegisVault Firewall Active</string>
+    <string name="firewall_notification_body">Blocking %1$d app(s) locally (100% offline)</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_security">Security</string>
+    <string name="settings_biometric">Biometric Unlock</string>
+    <string name="settings_block_screenshots">Block Screenshots (FLAG_SECURE)</string>
+    <string name="settings_lock_now">Lock App Now</string>
+    <string name="settings_appearance">Appearance &amp; Language</string>
+    <string name="settings_amoled">AMOLED Pure Black Mode</string>
+    <string name="settings_language">Language</string>
+    <string name="lang_system">System</string>
+    <string name="lang_en">English</string>
+    <string name="lang_es">Español</string>
+    <string name="settings_privacy_info">Privacy Guarantee</string>
+    <string name="settings_privacy_body">AegisVault declares zero INTERNET permission in AndroidManifest.xml. All encryption uses AES-256-GCM backed by Android Keystore.</string>
+    <string name="settings_version">Version %1$s</string>
+
+    <!-- Common -->
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="close">Close</string>
+</resources>

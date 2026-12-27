@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AegisVault</string>
+    <string name="zero_network_badge">SIN RED • 100% OFFLINE</string>
+
+    <!-- Navegación -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_vault">Bóveda</string>
+    <string name="nav_totp">2FA</string>
+    <string name="nav_docs">Docs</string>
+    <string name="nav_firewall">Firewall</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- Pantalla de bloqueo -->
+    <string name="lock_setup_title">Crear PIN Maestro</string>
+    <string name="lock_setup_subtitle">Protege tu bóveda, códigos 2FA y documentos sin conexión.</string>
+    <string name="lock_confirm_title">Confirmar PIN Maestro</string>
+    <string name="lock_enter_title">Desbloquear AegisVault</string>
+    <string name="lock_enter_subtitle">Ingresa tu PIN de 4–8 dígitos o usa biometría</string>
+    <string name="lock_pin_mismatch">Los PIN no coinciden. Inténtalo de nuevo.</string>
+    <string name="lock_pin_wrong">PIN incorrecto</string>
+    <string name="lock_pin_short">Ingresa al menos 4 dígitos</string>
+    <string name="lock_use_biometric">Usar Biometría</string>
+    <string name="lock_continue">Continuar</string>
+    <string name="lock_unlock">Desbloquear</string>
+    <string name="biometric_prompt_title">Desbloquear AegisVault</string>
+    <string name="biometric_prompt_subtitle">Verifica tu identidad para acceder a los datos cifrados</string>
+    <string name="biometric_cancel">Usar PIN</string>
+
+    <!-- Panel principal -->
+    <string name="dashboard_title">Resumen de Privacidad</string>
+    <string name="dashboard_subtitle">Todo permanece cifrado en este dispositivo. Sin permiso de internet.</string>
+    <string name="stat_vault_files">Archivos</string>
+    <string name="stat_totp_codes">2FA y Notas</string>
+    <string name="stat_documents">Documentos</string>
+    <string name="stat_firewall">Firewall</string>
+    <string name="status_active">Activo</string>
+    <string name="status_inactive">Apagado</string>
+    <string name="status_blocked_apps">%1$d bloqueadas</string>
+    <string name="alert_expiring_soon">%1$d documento(s) vencen en los próximos 30 días</string>
+    <string name="quick_actions">Acciones Rápidas</string>
+    <string name="action_clean_image">Limpiar Metadatos</string>
+    <string name="action_add_totp">Agregar 2FA</string>
+    <string name="action_add_doc">Agregar Documento</string>
+    <string name="action_toggle_firewall">Firewall Local</string>
+    <string name="share_cleaned_result">¡Metadatos eliminados! %1$d etiqueta(s) sensible(s) borrada(s).</string>
+
+    <!-- Bóveda y limpiador de metadatos -->
+    <string name="vault_title">Bóveda y Metadatos</string>
+    <string name="vault_import">Importar a Bóveda</string>
+    <string name="vault_clean_share">Limpiar y Compartir</string>
+    <string name="vault_strip_toggle">Limpiar EXIF/GPS al importar</string>
+    <string name="vault_empty">Tu bóveda cifrada está vacía.\nImporta archivos o limpia metadatos antes de compartir.</string>
+    <string name="vault_stripped_badge">Limpia (%1$d etiquetas)</string>
+    <string name="vault_encrypted_badge">AES-256</string>
+    <string name="vault_share">Compartir</string>
+    <string name="vault_delete">Eliminar</string>
+
+    <!-- 2FA y Notas Secretas -->
+    <string name="totp_title">2FA y Notas Secretas</string>
+    <string name="totp_tab_codes">Códigos 2FA</string>
+    <string name="totp_tab_notes">Notas y Recuperación</string>
+    <string name="totp_add">Agregar 2FA</string>
+    <string name="totp_add_note">Agregar Nota</string>
+    <string name="totp_empty">Sin cuentas 2FA todavía.\nAgrega una clave Base32 o pega un enlace otpauth://.</string>
+    <string name="notes_empty">Sin notas cifradas ni códigos de recuperación.</string>
+    <string name="totp_issuer">Servicio (ej. GitHub)</string>
+    <string name="totp_account">Cuenta / Correo</string>
+    <string name="totp_secret">Clave Base32 o enlace otpauth://</string>
+    <string name="totp_copied">Código copiado al portapapeles</string>
+    <string name="totp_invalid_secret">Clave Base32 o URI otpauth inválida</string>
+    <string name="note_title">Título</string>
+    <string name="note_content">Contenido secreto / códigos de recuperación</string>
+    <string name="note_recovery_toggle">Marcar como códigos de recuperación</string>
+    <string name="note_recovery_badge">RECUPERACIÓN</string>
+
+    <!-- Documentos -->
+    <string name="docs_title">Documentos e Identidad</string>
+    <string name="docs_add">Agregar Documento</string>
+    <string name="docs_empty">Sin documentos guardados.\nGuarda DNI, pasaporte, tarjetas o seguros offline.</string>
+    <string name="doc_cat_id">DNI / ID</string>
+    <string name="doc_cat_passport">Pasaporte</string>
+    <string name="doc_cat_card">Tarjeta</string>
+    <string name="doc_cat_insurance">Seguro</string>
+    <string name="doc_cat_other">Otro</string>
+    <string name="doc_field_title">Nombre del documento</string>
+    <string name="doc_field_number">Número de documento</string>
+    <string name="doc_field_holder">Titular</string>
+    <string name="doc_field_expiry">Vencimiento (AAAA-MM-DD)</string>
+    <string name="doc_field_notes">Notas (opcional)</string>
+    <string name="doc_attach_image">Adjuntar Foto</string>
+    <string name="doc_image_attached">Foto adjuntada</string>
+    <string name="doc_share_watermarked">Compartir con Marca</string>
+    <string name="doc_watermark_text">SOLO PARA VERIFICACIÓN</string>
+    <string name="doc_expired">Vencido hace %1$d días</string>
+    <string name="doc_expires_in">Vence en %1$d días</string>
+
+    <!-- Firewall Local -->
+    <string name="firewall_title">Firewall VPN Local</string>
+    <string name="firewall_desc">Bloquea el acceso a internet por app usando VpnService local. Sin servidores externos ni permiso INTERNET.</string>
+    <string name="firewall_toggle_on">Firewall Activo</string>
+    <string name="firewall_toggle_off">Firewall Detenido</string>
+    <string name="firewall_search">Buscar apps…</string>
+    <string name="firewall_show_system">Mostrar apps del sistema</string>
+    <string name="firewall_blocked">Bloqueada</string>
+    <string name="firewall_allowed">Permitida</string>
+    <string name="firewall_stop">Detener</string>
+    <string name="firewall_channel_name">Firewall Local</string>
+    <string name="firewall_notification_title">Firewall AegisVault Activo</string>
+    <string name="firewall_notification_body">Bloqueando %1$d app(s) localmente (100% offline)</string>
+
+    <!-- Ajustes -->
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_security">Seguridad</string>
+    <string name="settings_biometric">Desbloqueo biométrico</string>
+    <string name="settings_block_screenshots">Bloquear capturas (FLAG_SECURE)</string>
+    <string name="settings_lock_now">Bloquear app ahora</string>
+    <string name="settings_appearance">Apariencia e Idioma</string>
+    <string name="settings_amoled">Modo negro puro AMOLED</string>
+    <string name="settings_language">Idioma</string>
+    <string name="lang_system">Sistema</string>
+    <string name="lang_en">English</string>
+    <string name="lang_es">Español</string>
+    <string name="settings_privacy_info">Garantía de Privacidad</string>
+    <string name="settings_privacy_body">AegisVault no declara el permiso INTERNET en AndroidManifest.xml. Todo el cifrado usa AES-256-GCM con Android Keystore.</string>
+    <string name="settings_version">Versión %1$s</string>
+
+    <!-- Común -->
+    <string name="cancel">Cancelar</string>
+    <string name="save">Guardar</string>
+    <string name="close">Cerrar</string>
+</resources>
