@@ -3,7 +3,7 @@
 
     <!--
         AegisVault is ZERO-NETWORK by design.
-        It intentionally does NOT declare android.permission.INTERNET.
+       It intentionally does NOT declare network access permissions.
         The local firewall uses Android's on-device VpnService only.
     -->
     <uses-permission android:name="android.permission.USE_BIOMETRIC" />
